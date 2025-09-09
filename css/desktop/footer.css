@@ -1,0 +1,144 @@
+
+.footer{
+    width: 80%;
+    height: 900px;
+    margin: 100px auto 0;
+    position: relative;
+   
+}
+
+.footer .topfoot{
+    width: 100%;
+    height: 100px;
+    padding: 24px 12px;
+    margin-top: 40px;
+    display:grid;
+   grid-template-columns: repeat(4 , auto);
+   justify-content: space-between;
+   background-color: lightgrey;
+   align-items: center;
+   
+}
+.footer .topfoot div{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+   height: 50px;
+}
+.footer .topfoot div img{
+    width: 40px;
+    height: 40px;
+   
+}
+.footer .topfoot  div span{
+    font-family: dana bold;
+    font-size: 16px;  
+    line-height: 50px;
+}
+ .footer .mfooter{
+    width: 100%;
+    height: 350px;
+    padding-top: 40px;
+    display: grid;
+    justify-content: space-between;
+}
+ .footer .mfooter .gft{
+    width: 100%;
+    height: 319px;
+    display:grid;
+    grid-template-columns: repeat(6 , auto);
+    column-gap: 200px;
+    
+}
+ .footer .mfooter .gft  h2{
+    font-family: dana bold;
+    font-size: 22px;
+    margin-bottom: 20px;
+    white-space: nowrap;
+
+}
+.footer .mfooter .gft span{
+    color: gray;
+    font-family: dana medium;
+    font-size: 18px;
+    display: block;
+    margin-bottom: 20px;
+}
+.footer .mfooter .gft button{
+    display: flex;
+    flex-direction: column wrap;
+   margin-bottom: 20px;
+}
+.footer .bottomf{
+    width: 100%;
+    height: 524px;
+    padding:40px 20px;
+    position: absolute;
+    top: 70%;
+   
+}
+.footer .bottomf .bf{
+    display: flex;
+    flex-direction: column wrap;
+    column-gap: 20px;
+    justify-content: space-between;
+}
+.footer .bottomf .bf h2{
+    font-family: dana bold;
+    font-size: 22px;
+    white-space: nowrap;
+}
+.footer .bottomf .bf .text-truncate{
+    width: 960px;
+    height: 224px;
+    font-family: dana regular;
+    font-size: 18px;
+    color: gray;
+    margin-top: 20px;
+    position: absolute;
+    bottom: 100px;
+}
+.footer .bottomf .bf .rf span{
+    font-family: dana medium;
+    font-size: 18px;
+
+}
+.footer .bottomf .bf .rf input{
+    font-family: dana medium;
+    position: absolute;
+    left: 120px;
+    top: 20%;
+    width: 200px;
+    height: 45px;
+    border-radius: 8px;
+}
+.footer .bottomf .bf .rf button{
+    color: white;
+    font-family: dana bold;
+    width: 100px;
+    height: 44px;
+    outline: none;
+    border: none;
+    background-color: orangered;
+    border-radius: 8px;
+    position: absolute;
+    left: 10px;
+    top: 20%;
+}
+.img{
+    position: absolute;
+    left: 15px;
+    top: 35%;
+}
+.img img{
+    width: 86px;
+    height: 86px;
+    border: 1px solid lightgrey;
+    outline-offset: 4px;
+}
+.img svg{
+    width: 86px;
+    height: 86px;
+    border: 1px solid lightgrey;
+    outline-offset: 4px;
+}

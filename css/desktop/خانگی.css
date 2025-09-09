@@ -1,0 +1,513 @@
+
+.mobile{
+    display: none;
+}
+
+.desktop{
+    position: sticky;
+     top:0;
+    z-index:999999999999999999999999999999999999999999999999;
+    border-bottom: 1px solid lightgray;
+}
+.carddesktop{
+    width: 95%;
+    height: 92px;
+    margin: 0 40px;
+    padding: 0 8px;
+}
+.cfsdesktop{
+    width: 100%;
+    height: 92px;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+}
+/* right */
+
+.right{
+   
+    display: flex;
+    align-items:center;
+    row-gap: 8px;
+    
+}
+.right img{
+    width: 88px;
+    height: 40px;
+}
+.right .puz{
+    width: 112.26px;
+    height: 46px;
+    padding: 1px 6px;
+    margin-right: 24px;
+    margin-left: 10px;
+    background: none;
+    border: none;
+    display: flex;
+   align-items: center;
+    position: relative;
+    transition: 4000;
+}
+.puz:hover {
+    color: orangered;
+}
+.puz img{
+    width: 18px;
+    height: 18px;
+    margin-left: 4px;
+   
+}
+
+.puz span{
+   font-family: Dana bold;
+   font-size: 14px;
+   white-space: nowrap;
+}
+
+.right .s7z{
+    width: 688px;
+    height: 52px;
+    background-color: rgba(225, 223, 223, 0.596);
+    border-radius: 8px;
+}
+.s7z form{
+    width: 100%;
+    height: 100%;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+}
+form .cfs{
+    width: 632px;
+    height: 37.600px;
+    display: flex;
+    align-items: center;
+}
+.cfs img{
+    width: 24px;
+    height: 24px;
+}
+.cfs input{
+    width: 596px;
+    height: 21.6px;
+    margin-right: 12px;
+    padding: 8px 0;
+    background: none;
+    border: none;
+    outline: none;
+    font-family: Dana bold;
+    font-size: 14px;
+    color: rgba(211, 211, 211, 0.771);
+}
+.camera{
+    width: 28px;
+    height: 28px;
+}
+.camera img{
+    width: 28px;
+    height: 28px;
+}
+
+/* left */
+
+.left{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.left a{
+    width: 61px;
+    height: 52px;
+    margin-right: 40px;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.left a img{
+    width: 28px;
+    height: 28px;
+    position: relative;
+    right: 12px;
+}
+.left a span{
+    color: black;
+    width: 60.24px;
+    height: 21px;
+    margin-top: 8px;
+    display: block;
+    font-family: Dana medium;
+    font-weight: 500;
+    font-size: 12px;
+}
+.left button{
+    width: 100px;
+    height: 52px;
+    padding: 1px 6px;
+    margin-right: 40px;
+    background: none;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position:relative;
+}
+.left button img{
+    width: 28px;
+    height: 28px;
+    position: absolute;
+    top: 0;
+    right: 30px;
+}
+.left button span{
+    width: 80px;
+    height: 21.6px;
+    margin-top: 8px;
+    font-family: Dana medium;
+    display: block;
+    position: absolute;
+    bottom: -8px;
+    white-space: nowrap;
+    font-size: 14px;
+}
+.shop{
+    width: 53.58px;
+    height: 52px;
+    margin-right: 40px;
+   
+}
+.shop img{
+    width: 28px;
+    height: 28px;
+
+
+}
+.shop span{
+     color: black;
+    width: 60.24px;
+    height: 21px;
+    margin-top: 8px;
+    display: block;
+    font-family: Dana medium;
+    font-weight: 500;
+    font-size: 14px;
+}
+.gorfeh{
+    width: 128px;
+    height: 52px;
+    margin-right: 40px;
+    display: flex;
+    align-items: center;
+    border: 2px solid orangered;
+    border-radius: 8px;
+    padding: 0 12px;
+    position: relative;
+    transition: 4000;
+ 
+}
+.gorfeh a{
+    width: 38px;
+    height: 38px;
+    margin-right: 0;
+    margin-left: 5px;
+    position: absolute;
+    right: 0;
+}
+.gorfeh img{
+    width: 38px;
+    height: 38px;
+    margin-left: 5px;
+    position: absolute;
+    right: 0;
+}
+.gorfeh span{
+    font-family:Dana Bold;
+    font-size: 18px;
+    color: orangered; 
+    white-space: nowrap;
+    position: absolute;
+    left: 5px;
+}
+.gorfeh:hover{
+    background-color: rgba(225, 172, 153, 0.39);
+}
+.gorfeh:hover  span{
+    scale:1.22;
+}
+
+
+/* مگا منو */
+
+.menu{
+    display:none;
+    flex-flow: row wrap;
+    width:1100px;
+    height: 300px;
+    background-color: gray;
+    box-shadow: 1px 1px 5px 1px;
+    position: absolute;
+    right: 150px;
+    top:10%;
+    transition:2;
+    z-index: 11111111111111111111111;
+  
+ }
+ .menu1{
+    flex-grow: 1;
+    border-left: 1px solid gray;
+    
+ }
+ ul{
+    display: flex;
+    flex-flow: column wrap;
+    gap: 20px;
+    overflow-y: scroll;
+ }
+ .menu2{
+    flex-grow: 1;
+    border-left: 1px solid gray;
+ }
+ .menu3{
+    flex-grow: 2;
+    border-left: 1px solid gray;
+ }
+.puz:hover .menu{
+    display: block;
+    top: 13%;
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.home{
+    width: 80%;
+    height: 88px;
+    padding: 8px 24px;
+    margin: 0 auto;
+}
+.home .homein{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: inherit;
+    gap: 8px;
+}
+.home .homein a{
+    font-style: none;
+    font-family: dana regular;
+    font-size: 14px;
+    color: gray;
+
+}
+.home .homein img{
+    width: 12px;
+    height: 12px;
+}
+.home .homein span{
+    font-family: dana regular;
+    font-size: 14px;
+    color: gray;
+}
+
+
+.sliderhome{
+    width: 80%;
+    height: 500px;
+    padding:24px  ;
+    margin: 0 auto;
+    
+}
+.sliderhome h1{
+    font-family: dana bold;
+    font-size: 18px;
+    text-align: right;
+    color: black;
+    
+}
+
+.sliderhome .khat{
+    display: flex;
+    width: 100%;
+    height: 18px;
+}
+.khat .start{
+    width: 20px;
+    color: lightgray;
+}
+.sliderhome .khat hr{
+    color: lightgray;
+    width: 370px;
+}
+
+
+
+
+.sliderhome .myhome{
+    width: 100%;
+    height: 328px;
+    overflow: hidden;
+    margin: 50px auto 50px;
+    position: relative;
+}
+.sliderhome .myhome .swiper-wrapper{
+    width: 85%;
+    height: 100%;
+    overflow: hidden;
+    position: absolute;
+    right: 200px;
+}
+.sliderhome .myhome .swiper-wrapper .swiper-slide{
+    width: 165px;
+    height: 100%;
+    margin-left: 16px;
+}
+.sliderhome .myhome .swiper-wrapper .swiper-slide a{
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+}
+.sliderhome .myhome .swiper-wrapper .swiper-slide a img{
+    width: 165px;
+    height: 165px;
+    background-color: rgba(211, 211, 211, 0.612);
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+.sliderhome .myhome .swiper-wrapper .swiper-slide a p{
+    font-family: dana regular;
+    font-size: 16px;
+    color: black;
+    width: 162px;
+    height: 50px;
+    text-align: center;
+    text-decoration: none;
+
+}
+.sliderhome .myhome .nokteh{
+   position: absolute;
+   bottom: 0px;
+}
+
+
+.tak{
+    width: 80%;
+    height: 500px;
+    margin: 0 auto ;
+    padding: 24px 14px;
+    position: relative;
+}
+.tak .takslide{
+    width: 80%;
+    height: 100%;
+    position: absolute;
+    right: 200px;
+   
+}
+.tak .takslide .swiper-wrapper{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.tak .takslide .swiper-wrapper .swiper-slide{
+    width: 100%;
+    height: 100%;
+}
+.tak .takslide .swiper-wrapper .swiper-slide a{
+     width: 100%;
+    height: 100%;
+}
+.tak .takslide .swiper-wrapper .swiper-slide a img{
+   width: 100%;
+   height: 485px;
+}
+
+
+
+
+
+.blue{
+    width: 55%;
+    height: 250px;
+    margin: 50px auto ;
+}
+.blue .inblue{
+    width: 100%;
+    height: 100%;
+    padding: 24px 0;
+}
+.blue .inblue .basket{
+    width: 100%;
+    height: 100%;
+    padding: 0 12px;
+}
+.blue .inblue .basket .swiper-wrapper{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    align-items: center;
+}
+.blue .inblue .basket .swiper-wrapper .swiper-slide{
+    width: 124px;
+    height: 100%;
+    align-items: center;
+}
+.blue .inblue .basket .swiper-wrapper .swiper-slide a{
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    margin: 0 18px 24px;
+}
+.blue .inblue .basket .swiper-wrapper .swiper-slide a img{
+    width: 124px;
+    height: 124px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+   align-self: center;
+}
+.blue .inblue .basket .swiper-wrapper .swiper-slide a p{
+    font-family: dana regular;
+    font-weight: bold;
+    font-size: 18px;
+    color: rgb(54, 53, 53);
+    text-align: center;
+  
+
+}
+
+
+
+
+.rahat{
+    width: 80%;
+    height: 500px;
+    margin: 0 auto;
+}
+.rahat .parent {
+    width: 80%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 8px;
+    
+}
+
+.rahatmobile{
+    display: none;
+}
+.bottommenu{
+    display: none;
+}
+
+
+        
+
+
+

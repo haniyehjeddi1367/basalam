@@ -1,0 +1,403 @@
+.desktop{
+    display: none;
+}
+
+.mobile{
+    display: flex;
+    width: 80%;
+    margin:  5px auto;
+    overflow: hidden;
+}
+.cadrmobile{
+   width: 95%;
+    overflow: hidden;
+   height: 52px;
+   padding: 12px 0;
+   display: flex;
+   align-items: center;
+   position: relative;
+   /* right: 150px; */
+   margin: auto;
+   border-bottom: 1px solid lightgray;
+}
+.cadrmobile  a .arow{
+    width: 15px;
+    height: 22.4px;
+    align-self: self-start;
+}
+.cfsmobile{
+    width: 95%;
+    overflow: hidden;
+    margin: 0 auto;
+    height: 38px;
+    background-color: lightgray;
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    border-radius: 8px;
+   
+}
+.cadrmobile  .cfsmobile img{
+    width: 14px;
+    height: 14px;
+}
+.cadrmobile .cfsmobile span{
+    color: gray;
+    font-family: Dana medium;
+    font-size: 14px;
+}
+.cadrmobile  .cfsmobile .salam{
+    width: 30px;
+    height: 30px;
+}
+.cadrmobile  .cfsmobile .d3h{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 12px;
+    left: 20px;
+}
+.cadrmobile  .cfsmobile .d3h img{
+    width: 24px;
+    height: 24px;
+    
+}
+.desktop{
+    display: none;
+}
+
+.menu{display: none;}
+/* اضافی */
+.sliderax1{
+    width: 95%;
+}
+
+/* صفحه دوم */
+
+.home{
+    width: 80%;
+    height: 48px;
+    padding: 8px 24px;
+    margin: 0 auto;
+}
+.home .homein{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: inherit;
+    gap: 8px;
+}
+.home .homein a{
+    font-style: none;
+    font-family: dana regular;
+    font-size: 14px;
+    color: gray;
+    text-decoration: none;
+
+}
+.home .homein img{
+    width: 12px;
+    height: 12px;
+}
+.home .homein span{
+    font-family: dana regular;
+    font-size: 14px;
+    color: gray;
+    text-decoration: none;
+}
+
+
+.sliderhome{
+    width: 80%;
+    height: 300px;
+    padding:24px  ;
+    margin: 0 auto;
+    
+}
+.sliderhome h1{
+    font-family: dana bold;
+    font-size: 14px;
+    text-align: right;
+    color: black;
+    
+}
+
+.sliderhome .khat{
+    display: flex;
+    width: 100%;
+    height: 18px;
+}
+.khat .start{
+    width: 20px;
+    color: lightgray;
+}
+.sliderhome .khat hr{
+    color: lightgray;
+    width: 370px;
+}
+
+
+
+
+.sliderhome .myhome{
+    width: 90%;
+    height: 200px;
+    overflow: hidden;
+    margin: 50px auto 50px;
+    position: relative;
+}
+.sliderhome .myhome .swiper-wrapper{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.sliderhome .myhome .swiper-wrapper .swiper-slide{
+    width: 150px;
+    height: 100%;
+    margin-left: 16px;
+}
+.sliderhome .myhome .swiper-wrapper .swiper-slide a{
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+}
+.sliderhome .myhome .swiper-wrapper .swiper-slide a img{
+    width: 125px;
+    height: 125px;
+    background-color: rgba(211, 211, 211, 0.612);
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.sliderhome .myhome .swiper-wrapper .swiper-slide a p{
+    font-family: dana regular;
+    font-size: 14px;
+    color: black;
+    text-align: center;
+    font-style: none;
+}
+.sliderhome .myhome .nokteh{
+   position: absolute;
+   bottom: 0px;
+}
+
+
+.tak{
+    width: 80%;
+    height: 200px;
+    margin: 0 auto;
+    padding: 24px 14px;
+}
+.tak .takslide{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.tak .takslide .swiper-wrapper{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.tak .takslide .swiper-wrapper .swiper-slide{
+    width: 100%;
+    height: 100%;
+}
+.tak .takslide .swiper-wrapper .swiper-slide img{
+    width: 100%;
+    height: inherit;
+}
+
+
+
+
+
+.blue{
+    width: 75%;
+    height: 250px;
+    margin: 50px auto ;
+}
+.blue .inblue{
+    width: 100%;
+    height: 100%;
+    padding: 24px 0;
+}
+.blue .inblue .basket{
+    width: 100%;
+    height: 100%;
+    padding: 0 12px;
+}
+.blue .inblue .basket .swiper-wrapper{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    align-items: center;
+}
+.blue .inblue .basket .swiper-wrapper .swiper-slide{
+    width: 124px;
+    height: 100%;
+    align-items: center;
+}
+.blue .inblue .basket .swiper-wrapper .swiper-slide a{
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    margin: 0 18px 24px;
+}
+.blue .inblue .basket .swiper-wrapper .swiper-slide a img{
+    width: 124px;
+    height: 124px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+   align-self: center;
+}
+.blue .inblue .basket .swiper-wrapper .swiper-slide a p{
+    font-family: dana regular;
+    font-weight: bold;
+    font-size: 18px;
+    color: rgb(54, 53, 53);
+    text-align: center;
+  
+
+}
+
+.bottommenu{
+    width: 100%;
+    height: 55px;
+    margin: 0 auto;
+    position: fixed;
+    bottom: 0;
+}
+.bottommenu .bmmu{
+    background-color: lightgray;
+    width: 100%;
+    height: 100%;
+    padding: 0 8px;
+    display: flex;
+}
+.bottommenu .bmmu .left{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+   justify-content: space-around;
+    gap: 8px;
+    align-items: center;
+}
+
+ .bottommenu .bmmu .left .hastag{
+    width: 61px;
+    height: 52px;
+    margin-right: 40px;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+ .bottommenu .bmmu .left .hastag img{
+    width: 28px;
+    height: 28px;
+    position: relative;
+    right: 12px;
+}
+ .bottommenu .bmmu .left .hastag span{
+    color: black;
+    width: 60.24px;
+    height: 21px;
+    margin-top: 4px;
+    display: block;
+    font-family: Dana medium;
+    font-weight: 500;
+    font-size: 12px;
+}
+ .bottommenu .bmmu .left button{
+    width: 100px;
+    height: 52px;
+    padding: 1px 6px;
+    margin-right: 40px;
+    background: none;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position:relative;
+}
+ .bottommenu .bmmu .left button img{
+    width: 28px;
+    height: 28px;
+    position: absolute;
+    top: 0;
+    right: 30px;
+}
+ .bottommenu .bmmu .left button span{
+    width: 80px;
+    height: 21.6px;
+    font-family: Dana medium;
+    display: block;
+    position: absolute;
+    bottom: -4px;
+    white-space: nowrap;
+    font-size: 14px;
+}
+.shop{
+    width: 53.58px;
+    height: 52px;
+    margin-right: 40px;
+   
+}
+.shop img{
+    width: 28px;
+    height: 28px;
+
+
+}
+.shop span{
+     color: black;
+    width: 60.24px;
+    height: 21px;
+    margin-top: 4px;
+    display: block;
+    font-family: Dana medium;
+    font-weight: 500;
+    font-size: 14px;
+}
+.gorfeh{
+    width: 128px;
+    height: 52px;
+    margin-right: 40px;
+    display: flex;
+    align-items: center;
+    border: 2px solid orangered;
+    border-radius: 8px;
+    padding: 0 12px;
+    position: relative;
+    transition: 4000;
+ 
+}
+.gorfeh a{
+    width: 38px;
+    height: 38px;
+    margin-right: 0;
+    margin-left: 5px;
+    position: absolute;
+    right: 0;
+}
+.gorfeh img{
+    width: 38px;
+    height: 38px;
+    margin-left: 5px;
+    position: absolute;
+    right: 0;
+}
+.gorfeh span{
+    font-family:Dana Bold;
+    font-size: 18px;
+    color: orangered; 
+    white-space: nowrap;
+    position: absolute;
+    left: 5px;
+}
+.gorfeh:hover{
+    background-color: rgba(225, 172, 153, 0.39);
+}
+.gorfeh:hover  span{
+    scale:1.22;
+}
+
+

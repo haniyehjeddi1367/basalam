@@ -1,0 +1,817 @@
+.main{
+    display: none;
+}
+
+.mainmobile{
+    width:95%;
+        overflow: hidden;
+    height: 120px;
+    background-color: lightgrey;
+    margin: 0 auto;
+}
+.mainmobile .story{
+    width:100%;
+    height: 120px;
+    vertical-align: middle;
+    overflow: hidden;
+
+}
+.mainmobile .story .swiper-wrapper{
+    width: 100%;
+        overflow: hidden;
+    height: 90px;
+    padding: 16px 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center ;
+  
+}
+.mainmobile .story .swiper-wrapper .swiper-slide{
+    width: 72px;
+    height: 97px;
+    background: transparent;
+    display: flex;
+    flex-flow: column wrap;
+}
+.mainmobile .story .swiper-wrapper .swiper-slide a{
+    width: 60px;
+    height: 60px;
+}
+.mainmobile .story .swiper-wrapper .swiper-slide a img{
+    width: 60px;
+    height: 60px;
+    outline: 2px solid lightseagreen;
+    border-radius:50%;
+}
+.mainmobile .story .swiper-wrapper .swiper-slide a:hover img{
+    outline: 2px solid blue;
+}
+.mainmobile .story .swiper-wrapper .swiper-slide span{
+    position: absolute;
+    bottom: -5px;
+    right: 0px;
+    color:gray;
+    font-family: Dana regular;
+    font-size: 10px;
+    white-space: nowrap;
+}
+.mainmobile .story .swiper-wrapper .swiper-slide p{
+    font-family: Dana regular;
+    color:gray;
+    font-size: 10px;
+    white-space: nowrap;
+    display: block;
+    margin: 10px;
+    margin-right: 10px;
+}
+.mainmobile .story .swiper-wrapper .swiper-slide button{
+    display: block;
+    font-size: 10px;
+    white-space: nowrap;
+    font-family: Dana regular;
+    color: orangered;
+    background: none;
+    border: none;
+   cursor: pointer;
+}
+
+
+
+.top-sliderm{
+    width: 95%;
+        overflow: hidden;
+    height: 360px;
+    overflow: hidden;
+    position: relative;
+    margin: 0 auto;
+}
+.top-sliderm .slider{
+    width:100%;
+    height: 360px;
+    margin-bottom: 10px;
+}
+.top-sliderm .slider .swiper-wrapper{
+    width:100%m;
+    height: 100%;
+}
+.top-sliderm .slider .swiper-wrapper .swiper-slide{
+    width:100%;
+    height: inherit;
+}
+.top-sliderm .slider .swiper-wrapper .swiper-slide a{
+    width: 100%;
+    height: 360px;
+}
+.top-sliderm .slider .swiper-wrapper .swiper-slide a img{
+    width: 100%;
+    height:100%;
+   
+}
+.top-slider{
+    display: none;
+      width: 95%;
+          overflow: hidden;
+}
+
+
+.slider2{
+     width: 95%;
+         overflow: hidden;
+    height: 150px;
+    padding: 0 8px;
+    background-color: lightgray;
+    position: relative;
+    margin: 0 auto;
+}
+.slider2 .two{
+    width: 95%;
+    
+    height: 100px;
+    margin-bottom: 56px;
+    position: absolute;
+    right: 12px;
+    top: 50px;
+}
+
+ .slider2 .two .new{
+    width: 98%;
+    height: 100px;
+    position: absolute;
+    right: 10px;
+ }
+  .slider2 .two .new .swiper-wrapper{
+    flex-flow: column wrap;
+    overflow: hidden;
+    width: 100%;
+  }
+.slider2 .two .new .swiper-wrapper .swiper-slide {
+    background-color: transparent;
+    width: 95px !important;
+    height: 66px;
+    display: flex;
+    flex-direction: column;
+     border-left: 1px solid rgba(128, 128, 128, 0.406);
+}
+.slider2 .two .new .swiper-wrapper .swiper-slide a{
+    width: 76.45px;
+    height: 66px;
+    display: block;
+   
+}
+.slider2 .two .new .swiper-wrapper .swiper-slide a svg{
+    width: 32px;
+    height: 32px;
+}
+.slider2 .two .new .swiper-wrapper .swiper-slide span{
+    white-space: nowrap;
+    font-family: Dana bold;
+    font-size: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.orengdesktop{
+    width: 90%;
+    height: 800px;
+    padding: 0 8px;
+    margin: 0 auto;
+    position: relative;
+    top: 30px;
+}
+.orengdesktop .circle{
+    width: 320px;
+    height: 294px;
+    margin:0 auto;
+    padding-top: 26px;
+    background-color:#ff5c35;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+   
+}
+.orengdesktop .circle svg{
+    position: absolute;
+    right: 40%;
+    width: 106px;
+    height: 63px;
+}
+.orengdesktop .inoreng{
+    width: 100%;
+    height: 600px;
+    padding: 24px 0;
+    background-color: #ff5c35;
+    position: absolute;
+    top: 100px;
+    border-radius: 30px;
+    margin: 0 auto;
+}
+.orengdesktop .inoreng .into{
+    width: 100%;
+    height: 50px;
+    padding: 0 24px;
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.orengdesktop .inoreng .into span{
+    font-family: Dana bold;
+    color: white;
+    font-size: 22px;
+    white-space: nowrap;
+   
+}
+.orengdesktop .inoreng .into b{
+    font-family: Dana medium;
+    font-size: 20px;
+    color: black;
+}
+.orengdesktop .box{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.orengdesktop .cb{
+    width: 100%;
+    height: 490px;
+    display: flex;
+    position: relative;
+}
+.box .cb .swiper-wrapper{
+   
+    width: 85%;
+    height: 100%;
+    display:flex;
+    overflow: hidden;
+    position: absolute;
+    gap: 10px;
+    right: 50px;
+}
+
+ .box .cb .swiper-wrapper .swiper-slide{
+    width: 264px;
+    height: 490px;
+    border-radius: 18px;
+    padding: 16px;
+    background-color: white;
+     overflow: hidden;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox{
+    display: flex;
+    flex-direction: column;
+    border-radius: 18px;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    row-gap: 10px;
+    overflow: hidden;
+    justify-content: center;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox a img{
+    width: 180px;
+    height: 180px;
+    border-radius: 10px;
+    position: absolute;
+    right:0px;
+    top: 15px;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox a span{
+    position: absolute;
+    top:18px;
+    width: 112px;
+    height: 20px;
+    right: 0px;
+    background: red;
+    color: white;
+    font-family: Dana Regular;
+    font-size: 13px;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox h2{
+    width: px;
+    height: 43px;
+    overflow: hidden;
+    font-size: 12px;
+    font-family: Dana medium;
+    position: absolute;
+    right: 0px;
+    top: 200px;
+   
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox .start{
+    font-family: Dana regular;
+    font-weight: bolder;
+    font-size: 16px;
+    position: absolute;
+    bottom: 137px;
+    right: 30px;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox img{
+    width: 16px;
+    height: 16px;
+    position: absolute;
+    bottom: 145px;
+    right: 10px;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox .coment{
+    position: absolute;
+    bottom: 136px;
+    right: 68px;
+    color: grey;
+    font-family: Dana regular;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox .off{
+    width: 46px;
+    height: 20px;
+    padding: 0 4px;
+    background: #ff5d3575;
+    border-radius: 4px;
+    position: absolute;
+    bottom: 60px;
+    right: 10px;
+    font-size: 12px;
+    color: #f0481e;
+    text-align: end;
+    line-height: 20px;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox .fire{
+    width: 14px;
+    height: 14px;
+    position: absolute;
+    bottom: 65px;
+    right: 10px;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox .number{
+   position: absolute;
+    bottom: 110px;
+    left: 10px; 
+    font-family: dana bold;
+    color: black;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox .ng{
+    position: absolute;
+    bottom: 80px;
+    left: 10px; 
+    text-decoration: line-through;
+    color: gray;
+    font-family: dana regular;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox .mondeh{
+    color: #f0481e;
+    font-family: dana regular;
+    position: absolute;
+    bottom: 38px;
+    right: 10px; 
+    font-size: 14px;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox .ghorfeh{
+    background: lightgray;
+    color: gray;
+     font-family: Dana regular;
+     font-size: 12px;
+    position: absolute;
+    bottom: 15px;
+    left: 25px; 
+    border-radius: 2px;
+}
+.box .cb .swiper-wrapper .swiper-slide .inbox .free{
+    background: lightgray;
+    color: gray;
+     font-family: Dana regular;
+     font-size: 12px;
+    position: absolute;
+    bottom: 15px;
+    left: 70px; 
+    border-radius: 2px;
+}
+.box .cb .swiper-wrapper .swiper-slide .more{
+    color: #f0481e;
+    font-family: dana bold;
+    font-size: 18px;
+    text-align: center;
+    line-height: 490px;
+}
+
+
+
+.axdesktop{
+    display: none;
+    width: 95%;
+    overflow: hidden;
+}
+
+.axmobile{
+     width: 95%;
+    height: 265px;
+    padding: 0 8px;
+   margin:0 auto;
+    overflow: hidden;
+}
+.axmobile .mx{
+    width:468px;
+    height: 216px;
+  margin: 0 auto;
+}
+.axmobile .mx a{
+    width: 100%;
+    height: 100%;
+}
+.axmobile .mx a img{
+    width: 100%;
+    height: 100%;
+}
+
+
+/* slider2 */
+
+
+.slider2{
+    width:100%;
+    height: 100px;
+    margin: 0 auto;
+    padding: 0 8px;
+    background-color: whitesmoke;
+    position: relative;
+    
+}
+.slider2 .two{
+    width: 95%;
+    height: 100px;
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    padding: 8px 0;
+}
+
+ .slider2 .two .new{
+    width: 98%;
+    height: 100px;
+    position: absolute;
+    right: 30px;
+ }
+  .slider2 .two .new .swiper-wrapper{
+    flex-flow: column wrap;
+    overflow: hidden;
+    width: 90%;
+    height: 100px;
+    position: absolute;
+    right: 10px;
+     
+  }
+.slider2 .two .new .swiper-wrapper .swiper-slide {
+    background-color: transparent;
+    width: 76.45px;
+    height: 66px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-left: 5px;
+    border-left: 1px solid rgba(128, 128, 128, 0.406);
+}
+.slider2 .two .new .swiper-wrapper .swiper-slide a{
+    width: 76.45px;
+    height: 66px;
+    display: block;
+   
+}
+.slider2 .two .new .swiper-wrapper .swiper-slide a img{
+    width: 32px;
+    height: 32px;
+   margin-right: 10px;
+}
+.slider2 .two .new .swiper-wrapper .swiper-slide span{
+    white-space: nowrap;
+    font-family: Dana bold;
+    font-size: 10px;
+
+}
+.slider2 .two .new .swiper-button-next{
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    left: 10px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*   we */
+
+.we{
+    overflow: hidden;
+    width: 95%;
+    height: 200px;
+    margin: 0 auto 56px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    column-gap: 20px;
+}
+.we span{
+    font-family: dana bold;
+    font-size: 18px;
+    white-space: nowrap;
+    margin: 5px;
+}
+.we .sliderwe{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    position: absolute;
+    top: 50px;
+}
+.we .sliderwe .swiper-wrapper{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    right: 10px;
+    overflow: hidden;
+}
+.we .sliderwe .swiper-wrapper .swiper-slide {
+    border-radius: 10px;
+    
+}
+.we .sliderwe .swiper-wrapper .swiper-slide a img{
+    border-radius: 10px;
+    height: 100%;
+    width: 100%;
+}
+.we .sliderwe .swiper-wrapper .swiper-slide video{
+    width: 100%;
+    height:100%; 
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+.sliderax{
+    display: none;
+}
+
+
+/* *    slider we2  */
+
+.we2{
+    overflow: hidden;
+     width: 95%;
+    height: 200px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    column-gap: 10px;
+    position: relative;
+    margin: 0 auto 56px;
+}
+.we2 span{
+    font-family: dana bold;
+    font-size: 18px;
+    white-space: nowrap;
+}
+.we2 .sliderwe2{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    position: absolute;
+    top: 50px;
+}
+.we2 .sliderwe2 .swiper-wrapper{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    right: 20px;
+    overflow: hidden;
+}
+.we2 .sliderwe2 .swiper-wrapper .swiper-slide {
+    border-radius: 10px;
+}
+.we2 .sliderwe2 .swiper-wrapper .swiper-slide a img{
+    border-radius: 10px;
+    height: 100%;
+    width: 100%;
+}
+.we2 .sliderwe2 .swiper-wrapper .swiper-slide video{
+    width: 100%;
+    height:100%; 
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* history */
+
+.history{
+    overflow: hidden;
+    width: 95%;
+    height: 320px;
+    margin:0 auto 56px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    column-gap: 10px;
+    position: relative;
+}
+.history span{
+    font-family: dana bold;
+    font-size: 18px;
+    white-space: nowrap;
+   
+}
+.history .history1{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    position: absolute;
+    top: 50px;
+}
+.history .history1 .swiper-wrapper{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    right: 20px;
+    overflow: hidden;
+}
+.history .history1 .swiper-wrapper .swiper-slide {
+    border-radius: 10px;
+    background-color: white;
+    
+}
+.history .history1 .swiper-wrapper .swiper-slide a img{
+    border-radius: 10px;
+    height: 100%;
+    width: 100%;
+}
+.history .history1 .swiper-wrapper .swiper-slide p{
+   
+    font-family: dana bold;
+    font-size: 12px;
+    color: black;
+    position: absolute;
+    bottom:65px;
+    right: 8px;
+}
+.history .history1 .swiper-wrapper .swiper-slide span{
+    position: absolute;
+    bottom: 50px;
+    right: 10px;
+    font-size: 10px;
+    font-family: dana bold;
+   
+}
+
+
+
+/*    بازارگردی    */
+
+
+
+.bazar{
+    width:95%;
+    padding: 0 8px;
+    margin:0 auto ;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 50px;
+    overflow: hidden;
+    margin-bottom: 80px;
+
+}
+.bazar span{
+   font-family: dana bold;
+    font-size: 18px;
+    white-space: nowrap; 
+}
+ 
+.parentd {
+   height:700px ;
+   display: flex;
+   flex-flow: row wrap;
+   justify-content: center;
+   align-items: center;
+   gap: 8px;
+}
+    
+.odd{
+    width: 32%;
+    display: grid;
+    grid-template-rows: 1fr 1.5fr 1fr 1.5fr ;
+    grid-template-columns: 1fr;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.odd img{
+    width: 100%;
+    height: 100%;
+     border-radius: 10px;
+}
+.odd video{
+     width: 100%;
+    height: 100%;
+     border-radius: 10px;
+}
+.even {
+    width:32%;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+.even img{
+    width: 100%;
+    height: 100%;
+     border-radius: 10px;
+}
+.even video{
+    width: 100%;
+    height: 100%;
+     border-radius: 10px;
+}
+
+.bazar .shadow{
+    width: 99.5%;
+    height: 100%;
+    border-radius: 15px;
+    position: absolute;
+    bottom: -30px;
+    right: 0;
+    background-image: linear-gradient(to top,rgba(248, 247, 247, 0.8),rgb(0,0,0,.1),rgb(0,0,0,0));
+}
+/*   khat more  */
+
+
+
+.khat{
+    width: 80%;
+    height: 50px;
+    position: relative;
+    top: 50px;
+    margin: 0 auto;
+}
+.khat .rih{
+    width: 36%;
+    position: absolute;
+    right: 0;
+    top: 10px;
+}
+
+.khat .lefh{
+    width: 36%;
+    position: absolute;
+    left: 0;
+    top: 10px;
+
+}
+.khat div button{
+    width: 150px;
+    height: 30px;
+    background-color: #f0481e;
+    color: white;
+    font-family: dana medium;
+    font-size: 14px;
+    outline: none;
+    position: absolute;
+    right: 38%;
+    border: none;
+    border-radius: 10px;
+}
+.axd{
+    width: 100%;
+    overflow: hidden;
+    display: none;
+}
+
+
